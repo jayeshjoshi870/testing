@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A simple, friendly website with information, contact details, registration and login." />
+  <title>BrightPath | Welcome</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">B</span> BrightPath</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="navMenu">
+      <a href="#home">Home</a><a href="#about">About Us</a><a href="#information">Information</a><a href="#contact">Email Us</a>
+      <button class="nav-login" data-open="login">Login</button>
+      <button class="nav-register" data-open="register">Register</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">WELCOME TO BRIGHTPATH</p>
+        <h1>A simple place to<br /><span>get started.</span></h1>
+        <p class="hero-text">Find useful information, learn about us, and create your free account in just a few steps.</p>
+        <div class="hero-actions"><button class="primary-btn" data-open="register">Create an account</button><a class="text-link" href="#about">Discover more →</a></div>
+        <div class="trust-note"><span class="dot"></span> Friendly support · Helpful information · Easy access</div>
+      </div>
+      <div class="hero-card" aria-label="Welcome illustration">
+        <div class="sun"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="floating-note note-one">✦ &nbsp; Your next step starts here</div>
+        <div class="big-circle"><span>BP</span></div>
+        <div class="floating-note note-two">✓ &nbsp; Simple and convenient</div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-tag">WHO WE ARE</div><h2>About Us</h2>
+      <p class="section-intro">BrightPath is a simple online space designed to make getting information and connecting with us easy.</p>
+      <div class="feature-grid">
+        <article class="feature"><div class="feature-icon">◎</div><h3>Our mission</h3><p>Make useful information easy to find and understand.</p></article>
+        <article class="feature"><div class="feature-icon">◇</div><h3>Our approach</h3><p>Keep things clear, welcoming, and straightforward.</p></article>
+        <article class="feature"><div class="feature-icon">♡</div><h3>Our promise</h3><p>Help visitors find the right next step and contact us easily.</p></article>
+      </div>
+    </section>
+
+    <section class="info-section" id="information">
+      <div class="info-content"><div class="section-tag">GOOD TO KNOW</div><h2>Information at a glance</h2><p>Use this section to share your services, announcements, opening hours, or any important details visitors should know.</p>
+        <ul class="info-list"><li><span>01</span><div><strong>Easy registration</strong><small>Create an account using your name, email, and password.</small></div></li><li><span>02</span><div><strong>Member access</strong><small>Log in to see your personal welcome message.</small></div></li><li><span>03</span><div><strong>Get in touch</strong><small>Send us an email if you have a question.</small></div></li></ul>
+      </div><div class="info-panel"><div class="panel-top">YOUR BRIGHTPATH SPACE <span>● ONLINE</span></div><div class="panel-illustration">✧</div><h3>Everything in one place.</h3><p>Explore the website and make yourself at home.</p><button class="panel-btn" data-open="register">Join BrightPath →</button></div>
+    </section>
+
+    <section class="contact-section" id="contact"><div><div class="section-tag">LET'S TALK</div><h2>Have a question?</h2><p>We’d be happy to hear from you. Send us an email and we’ll get back to you.</p></div><a class="email-card" href="mailto:hello@brightpath.example"><span class="mail-icon">✉</span><span><small>EMAIL US</small><strong>hello@brightpath.example</strong></span><span class="arrow">↗</span></a></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">B</span> BrightPath</a><p>Simple information. Helpful connections.</p><small>© <span id="year"></span> BrightPath. All rights reserved.</small></footer>
+
+  <div class="modal-backdrop" id="authModal" hidden>
+    <section class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="close-modal" id="closeModal" aria-label="Close">×</button>
+      <div class="modal-brand"><span class="brand-mark">B</span></div>
+      <p class="section-tag">WELCOME TO BRIGHTPATH</p><h2 id="modalTitle">Create your account</h2><p class="modal-subtitle" id="modalSubtitle">Enter your details to get started.</p>
+      <form id="authForm">
+        <label id="nameLabel">Full name<input id="fullName" name="name" type="text" placeholder="Your name" autocomplete="name" /></label>
+        <label>Email address<input id="email" name="email" type="email" placeholder="you@example.com" required autocomplete="email" /></label>
+        <label>Password<input id="password" name="password" type="password" placeholder="At least 6 characters" minlength="6" required autocomplete="new-password" /></label>
+        <p class="form-message" id="formMessage" role="status"></p>
+        <button class="primary-btn submit-btn" id="submitBtn" type="submit">Create account</button>
+      </form>
+      <p class="switch-auth"><span id="switchText">Already have an account?</span> <button id="switchMode" type="button">Login</button></p>
+      <p class="demo-note">Demo website: account details are saved only in this browser. Do not use a real or reused password.</p>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
